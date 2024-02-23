@@ -1,7 +1,7 @@
 The Miniball detector angles and segment positions are constrained using the 22Ne(d,n)23Na reaction. Data is usually taken as a calibration before or after a campaign of experiments in which the orientation of the Miniball clusters remains the same. You should download this data and make sure you have a correct energy calibration and mapping of any segment swaps.
 
 
-## Analyse process
+## Analysis process
 
 ### Sort the data
 To sort the 22Ne data so that it can be analysed to determine the angles in the first instance, run the following command:
