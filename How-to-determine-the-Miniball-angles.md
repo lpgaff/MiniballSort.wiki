@@ -26,12 +26,12 @@ One no longer needs to pass the calibration file or the `-ebis` flag, since the 
 
 The results of the angle fit will be displayed in a PDF file (position_cal.pdf) for visual inspection. Here you can see a number of representations of the data; primarily, the calculated and experimental energies for all segments where data is provided and the corresponding residuals.
 
-![Comparison between experimental and calculated Doppler-shifted energies for each segment](../blob/main/doc/angle_fit_energy.png)
-![Residuals plot of experimental and calculated Doppler-shifted energies for each segment](../blob/main/doc/angle_fit_residuals.png)
+![Comparison between experimental and calculated Doppler-shifted energies for each segment](../blob/bugfixes/doc/angle_fit_energy.png)
+![Residuals plot of experimental and calculated Doppler-shifted energies for each segment](../blob/bugfixes/doc/angle_fit_residuals.png)
 
 One can also see representations of the segment positions in the theta-phi plane, as well as the x-y and x-z planes.
 
-![A representation of all segment positions in the theta-phi plane as determined by the fit routine](../blob/main/doc/angle_fit_positions.png)
+![A representation of all segment positions in the theta-phi plane as determined by the fit routine](../blob/bugfixes/doc/angle_fit_positions.png)
 
 
 ## Input file description
