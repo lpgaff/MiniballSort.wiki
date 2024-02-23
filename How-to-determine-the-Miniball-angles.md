@@ -15,13 +15,23 @@ If you need to update the channel mapping, energy calibration or segment swaps, 
 By adding the `-anglefit` flag in the previous step, `mb_sort` will have automatically tried to fit all of the Doppler-shifted 440 keV peaks coming from the 23Na in each of the segments. The result of these fits is written to a PDF file (peak_fits.pdf) for visual inspection of the quality, and a text file (22Ne_fitted_energies.dat) that can be used to refine the fitting procedure.
 It is sensible at this point to make a copy of the text file and edit or remove any data where the fit has failed, after inspection the results in the PDF file. 
 
+![An example of the Doppler-shifted 440 keV peak, fitted by mb_sort](/doc/peak_fit_22Ne.png)
+
 ### Improve the angle determination
 Now that you have refined your results from the peak fitting, you can re-run the angle determination using the peak energies in the text file. To do this, you can remove the raw data input to `mb_sort` and instead pass the peak energies using the `-angledata` flag, as shown below:
 ```
 mb_sort -s <settings file> -r <reaction file> -anglefit -angledata <22Ne_fitted_energies_refined.dat>
 ```
-One no longer needs to pass the calibration file or the `-ebis` flag, since the raw data is not resorted
+One no longer needs to pass the calibration file or the `-ebis` flag, since the raw data is not resorted.
 
+The results of the angle fit will be displayed in a PDF file (position_cal.pdf) for visual inspection. Here you can see a number of representations of the data; primarily, the calculated and experimental energies for all segments where data is provided and the corresponding residuals.
+
+![Comparison between experimental and calculated Doppler-shifted energies for each segment](../blob/main/doc/angle_fit_energy.png)
+![Residuals plot of experimental and calculated Doppler-shifted energies for each segment](../blob/main/doc/angle_fit_residuals.png)
+
+One can also see representations of the segment positions in the theta-phi plane, as well as the x-y and x-z planes.
+
+![A representation of all segment positions in the theta-phi plane as determined by the fit routine](../blob/main/doc/angle_fit_positions.png)
 
 
 ## Input file description
